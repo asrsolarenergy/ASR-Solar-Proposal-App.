@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">ASR Solar Proposal</string>
+
+    <string-array name="system_type_array">
+        <item>On-Grid</item>
+        <item>Off-Grid</item>
+        <item>Hybrid</item>
+    </string-array>
+
+    <string-array name="category_array">
+        <item>General</item>
+        <item>BC Category</item>
+    </string-array>
+</resources>
